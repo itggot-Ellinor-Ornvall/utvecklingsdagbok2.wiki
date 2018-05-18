@@ -1,7 +1,7 @@
 ## 2018-05-18 
 * Idag har jag skrivit css och html för förstasidan som jag i princip är färdig med. Jag har även ändrat storlek på en bild i ps.
 * Bra gick att skriva html. Mindre bra gick att få in bilden på den position jag önskar.
-* Nästa gång ska jag göra hambugermeny + js och bli klar med mitt projekt. Minst 1 sida, förhoppningsvis 2.
+* Nästa gång ska jag göra hambugermeny (js) och bli klar med mitt projekt. Minst 1 sida, förhoppningsvis 2.
 
 ## 2018-05-04
 * Idag har jag jobbat med html och css för min hemsida.
